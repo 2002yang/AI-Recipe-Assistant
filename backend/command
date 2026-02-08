@@ -1,0 +1,7 @@
+venv\Scripts\activate
+uvicorn app.main:app --reload
+
+{
+  "message": "我家里有番茄和鸡蛋，想吃清淡点的",
+  "session_id": "string"
+}
